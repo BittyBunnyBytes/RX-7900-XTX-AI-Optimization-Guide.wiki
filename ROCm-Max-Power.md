@@ -1,0 +1,1 @@
+ROCm (At least on my machine) limits my card to 305w at max when running AI models. You can change this to be higher (i.e 350w)
