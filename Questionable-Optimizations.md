@@ -1,1 +1,0 @@
-This is a page dedicated to optimizations that don't seem to be effective from my observations.
